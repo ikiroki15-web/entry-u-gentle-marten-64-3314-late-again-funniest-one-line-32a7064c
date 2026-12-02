@@ -21,7 +21,7 @@ function joinFragments(parts: string[]): string {
   return parts
     .map((part, index) => (index === 0 ? `${part} — ` : part))
     .join(" ")
-    .replace("  ", " ")
+    .replace(/ {2,}/g, " ")
     .trim();
 }
 
